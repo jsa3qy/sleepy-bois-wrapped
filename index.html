@@ -256,17 +256,18 @@
         .slide-1 .group-stat-item .stat-num { color: #1a1a1a; }
         .slide-2 { background: linear-gradient(135deg, #4a00e0 0%, #8e2de2 100%); }
         .slide-3 { background: linear-gradient(135deg, #c31432 0%, #240b36 100%); }
-        .slide-4 { background: linear-gradient(135deg, #0052d4 0%, #4364f7 50%, #6fb1fc 100%); }
-        .slide-5 { background: linear-gradient(135deg, #134e5e 0%, #71b280 100%); }
-        .slide-6 { background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%); }
-        .slide-7 { background: linear-gradient(135deg, #d31027 0%, #ea384d 100%); } /* Loved - red */
-        .slide-8 { background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%); } /* Liked - blue */
-        .slide-9 { background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%); color: #1a1a1a; } /* Laughed - yellow */
-        .slide-9 h2, .slide-9 .subtext, .slide-9 .mini-lb-item { color: #333; }
-        .slide-10 { background: linear-gradient(135deg, #8e44ad 0%, #9b59b6 100%); } /* Questioned - purple */
-        .slide-11 { background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%); } /* Disliked - dark */
-        .slide-12 { background: linear-gradient(135deg, #5f2c82 0%, #49a09d 100%); }
-        .slide-13 { background: linear-gradient(135deg, #1DB954 0%, #191414 100%); }
+        .slide-4 { background: linear-gradient(135deg, #134e5e 0%, #1a5d4a 100%); } /* Season - dark green */
+        .slide-5 { background: linear-gradient(135deg, #0052d4 0%, #4364f7 50%, #6fb1fc 100%); }
+        .slide-6 { background: linear-gradient(135deg, #134e5e 0%, #71b280 100%); }
+        .slide-7 { background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%); }
+        .slide-8 { background: linear-gradient(135deg, #d31027 0%, #ea384d 100%); } /* Loved - red */
+        .slide-9 { background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%); } /* Liked - blue */
+        .slide-10 { background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%); color: #1a1a1a; } /* Laughed - yellow */
+        .slide-10 h2, .slide-10 .subtext, .slide-10 .mini-lb-item { color: #333; }
+        .slide-11 { background: linear-gradient(135deg, #8e44ad 0%, #9b59b6 100%); } /* Questioned - purple */
+        .slide-12 { background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%); } /* Disliked - dark */
+        .slide-13 { background: linear-gradient(135deg, #5f2c82 0%, #49a09d 100%); }
+        .slide-14 { background: linear-gradient(135deg, #1DB954 0%, #191414 100%); }
 
         /* Navigation areas */
         .nav-left, .nav-right {
@@ -476,6 +477,63 @@
             font-weight: bold;
             opacity: 0.9;
         }
+
+        .top-messages-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+            max-width: 500px;
+            max-height: 70vh;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+            padding: 10px;
+        }
+
+        .top-message-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            text-align: left;
+        }
+
+        .top-message-first {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .top-message-rank {
+            font-weight: bold;
+            font-size: 1.1rem;
+            opacity: 0.7;
+            min-width: 30px;
+        }
+
+        .top-message-content {
+            flex: 1;
+        }
+
+        .top-message-text {
+            font-size: 0.95rem;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .top-message-reactions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .reaction-badge {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+        }
     </style>
 </head>
 <body>
@@ -599,6 +657,16 @@
             return emojis[type] || '💬';
         }
 
+        function getSeasonEmoji(season) {
+            const emojis = {
+                'Spring': '🌸',
+                'Summer': '☀️',
+                'Fall': '🍂',
+                'Winter': '❄️'
+            };
+            return emojis[season] || '📅';
+        }
+
         function generateReactionSlide(topList, reactionType, emoji, verb) {
             if (!topList || topList.length === 0) {
                 return `
@@ -674,6 +742,15 @@
                         <div class="subtext">That's ${(analytics.messagesSent / 365).toFixed(1)} messages per day on average!</div>
                     `
                 },
+                // Top season
+                {
+                    content: `
+                        <h2>Your Season</h2>
+                        <div class="emoji">${getSeasonEmoji(analytics.topSeason.name)}</div>
+                        <div class="highlight">${analytics.topSeason.name}</div>
+                        <div class="subtext">You sent ${analytics.topSeason.count.toLocaleString()} messages during ${analytics.topSeason.name.toLowerCase()}</div>
+                    `
+                },
                 // Reactions given
                 {
                     content: `
@@ -692,14 +769,26 @@
                         <div class="subtext">This was your go-to reaction</div>
                     `
                 },
-                // Most reacted message
+                // Top reacted messages
                 {
                     content: `
-                        <h2>Your Top Message</h2>
-                        <div class="emoji">🔥</div>
-                        ${analytics.mostReactedMessage.count > 0 ? `
-                            <div class="phrase-box">"${analytics.mostReactedMessage.text}"</div>
-                            <div class="subtext">${analytics.mostReactedMessage.count} reactions</div>
+                        <h2>Your Top Messages</h2>
+                        ${analytics.topReactedMessages.length > 0 ? `
+                            <div class="top-messages-list">
+                                ${analytics.topReactedMessages.map((msg, i) => `
+                                    <div class="top-message-item ${i === 0 ? 'top-message-first' : ''}">
+                                        <div class="top-message-rank">#${i + 1}</div>
+                                        <div class="top-message-content">
+                                            <div class="top-message-text">"${msg.text.length > 80 ? msg.text.substring(0, 80) + '...' : msg.text}"</div>
+                                            <div class="top-message-reactions">
+                                                ${Object.entries(msg.reactionsByType).map(([type, count]) =>
+                                                    `<span class="reaction-badge">${getReactionEmoji(type)} ${count}</span>`
+                                                ).join('')}
+                                            </div>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
                         ` : '<div class="subtext">No messages with reactions found</div>'}
                     `
                 },

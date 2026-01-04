@@ -7,7 +7,7 @@
       "end": "2026-01-03T21:36:58.000Z",
       "display": "May 2020 - Jan 2026"
     },
-    "generatedAt": "2026-01-04T23:29:11.409Z"
+    "generatedAt": "2026-01-04T23:45:05.662Z"
   },
   "groupStats": {
     "totalMessages": 172656,
@@ -185,10 +185,43 @@
       "reactionsGiven": 2905,
       "reactionsReceived": 3370,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Y’all are the best",
-        "count": 12
-      },
+      "topReactedMessages": [
+        {
+          "text": "Y’all are the best",
+          "totalCount": 12,
+          "reactionsByType": {
+            "Loved": 12
+          }
+        },
+        {
+          "text": "Thanks everyone for coming last night it was incredible! Couldn’t ask for better friends to have by my side, can’t wait to celebrate the real thing",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "Like for a truth is",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Liked": 9
+          }
+        },
+        {
+          "text": "Yay I didn’t get laid off",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "Naomi said if I throw up I’m in the dog house",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -300,6 +333,10 @@
             "count": 10
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 1726
       }
     },
     "Josh E": {
@@ -308,10 +345,47 @@
       "reactionsGiven": 979,
       "reactionsReceived": 2390,
       "favoriteReaction": "Emphasized",
-      "mostReactedMessage": {
-        "text": "I wanna do backyard habachi one of the first weeks in July, would yall be down?",
-        "count": 9
-      },
+      "topReactedMessages": [
+        {
+          "text": "I wanna do backyard habachi one of the first weeks in July, would yall be down?",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Liked": 8,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "Weekend morning crew?",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Liked": 9
+          }
+        },
+        {
+          "text": "Who works today?",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Liked": 5,
+            "Laughed": 1,
+            "Disliked": 3
+          }
+        },
+        {
+          "text": "Kinda funny kinda gross We have a corporate outing today so mad people are in the office cuz we are going straight from work soon. First time I have seen more than like 3 or 4 people at a time, now that all the tech people are here it smells like BO and butt cheeks",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        },
+        {
+          "text": "When Kyle touches my inner thigh",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Emphasized": 1,
+            "Laughed": 7
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -423,6 +497,10 @@
             "count": 3
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 1799
       }
     },
     "Jack Morris": {
@@ -431,10 +509,44 @@
       "reactionsGiven": 4276,
       "reactionsReceived": 11201,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "nicole just got engaged !!",
-        "count": 11
-      },
+      "topReactedMessages": [
+        {
+          "text": "nicole just got engaged !!",
+          "totalCount": 11,
+          "reactionsByType": {
+            "Loved": 11
+          }
+        },
+        {
+          "text": "the things we want most in life harry- condo in lb walsh- running marathon ian- 5 more min on the alarm clock tomorrow dan- tickets for the big game lfg!! marc- very blue mtn cans justin- kaatie and succulent penis mcgovern- wants a way out of this gc tom- freshly painted drywall kyle- fish n chips guvna josh- not to go alec- indie vibes tanner- longer legs sandy- his boys to go to ducking (not on my watch) elijah- bungo bash critical success",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 8,
+            "Liked": 1
+          }
+        },
+        {
+          "text": "can u just send a pic of your fucking feet",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        },
+        {
+          "text": "mcgovern when he sees a text from any of us",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        },
+        {
+          "text": "im almost home from wedding, traffic has been crazy in LB after i dropped ian off yesterday. Im on national now and still bumper to bumper.",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -546,6 +658,10 @@
             "count": 19
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 5976
       }
     },
     "Sandy": {
@@ -554,10 +670,44 @@
       "reactionsGiven": 3288,
       "reactionsReceived": 2558,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "BACK TO THE PIT YOU MIDGET!",
-        "count": 8
-      },
+      "topReactedMessages": [
+        {
+          "text": "BACK TO THE PIT YOU MIDGET!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        },
+        {
+          "text": "Idk this is allowed but McGoverns dad was sitting at east school yelling at people to vote for Kamala",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 7,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "I just won 10k",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Loved": 8
+          }
+        },
+        {
+          "text": "Freshman year of college maybe a like a few weeks into school I slept walked into my bathroom, closed and locked the door, and when I woke up it was literally pitch black in the bathroom and I thought I woke up blind",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "I remember pushing josh off the bench in Jb’s backyard and him just being like nah I have to go home now this is terrible",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -669,6 +819,10 @@
             "count": 4
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 1987
       }
     },
     "Matt Walsh": {
@@ -677,10 +831,44 @@
       "reactionsGiven": 17970,
       "reactionsReceived": 13829,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "You mean yanny??",
-        "count": 9
-      },
+      "topReactedMessages": [
+        {
+          "text": "You mean yanny??",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        },
+        {
+          "text": "You mean yanny??",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        },
+        {
+          "text": "Have a great honeymoon Tom!",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 1,
+            "Emphasized": 8
+          }
+        },
+        {
+          "text": "Leggggo Leenie and I got approved for our apartment",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "British people when it’s 101 degrees Celsius and their skin is melting off their body Right Whats all this then",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -792,6 +980,10 @@
             "count": 19
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 10253
       }
     },
     "Matt McGovern": {
@@ -800,10 +992,49 @@
       "reactionsGiven": 5044,
       "reactionsReceived": 2692,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Tan man !! Congrats on the PR in the half - youre a beast. Enjoy those cold beers 🍻",
-        "count": 9
-      },
+      "topReactedMessages": [
+        {
+          "text": "Tan man !! Congrats on the PR in the half - youre a beast. Enjoy those cold beers 🍻",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Emphasized": 7,
+            "Loved": 2
+          }
+        },
+        {
+          "text": "The post wedding blues hit. When all of the boys are together / significant others, its always the best night",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Emphasized": 8,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "Are people working friday?",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Disliked": 3,
+            "Laughed": 2,
+            "Liked": 2
+          }
+        },
+        {
+          "text": "I need a GUINNESS ASAP!",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Loved": 5,
+            "Emphasized": 2
+          }
+        },
+        {
+          "text": "Its all over",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Emphasized": 3,
+            "Laughed": 3
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -915,6 +1146,10 @@
             "count": 4
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 1413
       }
     },
     "Elijah Judge": {
@@ -923,10 +1158,48 @@
       "reactionsGiven": 1708,
       "reactionsReceived": 1710,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "only reasonable time to cry as a man is when the beer cooler is empty get it together",
-        "count": 7
-      },
+      "topReactedMessages": [
+        {
+          "text": "only reasonable time to cry as a man is when the beer cooler is empty get it together",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 2,
+            "Emphasized": 4,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "only reasonable time to cry as a man is when the beer cooler is empty get it together",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 2,
+            "Emphasized": 4,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "okay ill put my cock back in",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "okay ill put my cock back in",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "omg just remembered i had a dream where sandy came up to me and mcgovern but he was black now and i started calling him sandisimo",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 6,
+            "Liked": 1
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1034,6 +1307,10 @@
             "count": 1
           }
         ]
+      },
+      "topSeason": {
+        "name": "Summer",
+        "count": 670
       }
     },
     "Ian Jaffe": {
@@ -1042,10 +1319,44 @@
       "reactionsGiven": 5299,
       "reactionsReceived": 8358,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Officially out of the job jungle",
-        "count": 10
-      },
+      "topReactedMessages": [
+        {
+          "text": "Officially out of the job jungle",
+          "totalCount": 10,
+          "reactionsByType": {
+            "Loved": 10
+          }
+        },
+        {
+          "text": "Elijah im really sorry about your grandma. My condolences brother",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Emphasized": 8,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "That was so much fucking fun",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Emphasized": 8
+          }
+        },
+        {
+          "text": "I got day drunk",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "Tom make sure to tell meg happy birthday for me",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Emphasized": 7
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1157,6 +1468,10 @@
             "count": 21
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 10480
       }
     },
     "Kyle C": {
@@ -1165,10 +1480,47 @@
       "reactionsGiven": 1974,
       "reactionsReceived": 4419,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "If we were all anime/ manga characters Moo - gojo Jb - might guy Walsg - eren jaeger Sandy - meliodas Al - rintoro okabe Marc - Naruto Ian - Edward elric Tanner - dio brando Hosh - sasuke Harry -  Ichigo kurosaki Tom - luffy Jack - guts Ej-  usopp Dan - choji or light yagami Kyle - sukuna (but really Gintoki)",
-        "count": 9
-      },
+      "topReactedMessages": [
+        {
+          "text": "If we were all anime/ manga characters Moo - gojo Jb - might guy Walsg - eren jaeger Sandy - meliodas Al - rintoro okabe Marc - Naruto Ian - Edward elric Tanner - dio brando Hosh - sasuke Harry -  Ichigo kurosaki Tom - luffy Jack - guts Ej-  usopp Dan - choji or light yagami Kyle - sukuna (but really Gintoki)",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 2,
+            "Liked": 2,
+            "Loved": 3,
+            "Disliked": 2
+          }
+        },
+        {
+          "text": "Yup I’m officially an uncle",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Loved": 7
+          }
+        },
+        {
+          "text": "Ngl if u asked me at 13 if Jack would have a job where he can fist fight lunatics, I wouldn’t have been shocked",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "Printed 1000 of these and will be carrying them out when going to pubs and bars to place in front of random ppl",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "U look good hosh",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 1,
+            "Emphasized": 5
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1280,6 +1632,10 @@
             "count": 15
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 4624
       }
     },
     "Justin Barry": {
@@ -1288,10 +1644,48 @@
       "reactionsGiven": 6188,
       "reactionsReceived": 7998,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Like this message if Jack is also your friend",
-        "count": 13
-      },
+      "topReactedMessages": [
+        {
+          "text": "Like this message if Jack is also your friend",
+          "totalCount": 13,
+          "reactionsByType": {
+            "Liked": 12,
+            "Loved": 1
+          }
+        },
+        {
+          "text": "I’ll send balls pic if I get 8 likes on this message",
+          "totalCount": 11,
+          "reactionsByType": {
+            "Liked": 9,
+            "Disliked": 2
+          }
+        },
+        {
+          "text": "Can you guys please like this message?",
+          "totalCount": 10,
+          "reactionsByType": {
+            "Liked": 5,
+            "Laughed": 3,
+            "Questioned": 1,
+            "Disliked": 1
+          }
+        },
+        {
+          "text": "If we all had new jobs Harry Congressional Librarian Yarn Egg Watcher Jack Astral Consultant Tom  Monster truck mechanic Marc Rollercoaster test pilot Tanner Spelunker / Cave Goblin bounty hunter EJ The Egg Being Watched Moo Apple sauce health inspector Josh Pokemon name creator Alec Tuna Tartarer Dan Determines if a surface is sticky or not sticky for the global elites Sandy Male stripper for horny bachelorette parties",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        },
+        {
+          "text": "Someone broke in and put two more next to them 😹",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Laughed": 9
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1403,6 +1797,10 @@
             "count": 33
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 4674
       }
     },
     "Danny Talay": {
@@ -1411,10 +1809,44 @@
       "reactionsGiven": 2028,
       "reactionsReceived": 3234,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Like this message if you are interested in going to see dune 2 at the above imax theater location on the date and time specified",
-        "count": 8
-      },
+      "topReactedMessages": [
+        {
+          "text": "Like this message if you are interested in going to see dune 2 at the above imax theater location on the date and time specified",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Liked": 8
+          }
+        },
+        {
+          "text": "Marc voted against releasing the files",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 5,
+            "Emphasized": 2
+          }
+        },
+        {
+          "text": "I was driving with my airbag light on and I was like “that’s strange that I’ve never noticed the airbag light before” and then I convinced myself it means the airbag is working",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "https://x.com/AutismCapital/status/2002130326081188279?s=46 Autism Capital 🧩 (@AutismCapital) 7K likes · 115 replies WINNIE NOOOOO 😭",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "Sandy looks like an abnormal titan now compared to that pic",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1526,6 +1958,10 @@
             "count": 2
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 1274
       }
     },
     "Alec Wall": {
@@ -1534,10 +1970,45 @@
       "reactionsGiven": 657,
       "reactionsReceived": 385,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "At my wedding I’m gonna ask people to do a survey for the music but then whatever they put they have to sing karaoke and that will be the entertainment for the evening",
-        "count": 7
-      },
+      "topReactedMessages": [
+        {
+          "text": "At my wedding I’m gonna ask people to do a survey for the music but then whatever they put they have to sing karaoke and that will be the entertainment for the evening",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "Anneliese 3:28 :)",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Loved": 7
+          }
+        },
+        {
+          "text": "Kyle it’s okay you can just admit you pissed the bed",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Emphasized": 1,
+            "Laughed": 5
+          }
+        },
+        {
+          "text": "McDonald’s ball pit 8am",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Loved": 1,
+            "Laughed": 4
+          }
+        },
+        {
+          "text": "Hey but if Tyson loses it’s probably also game over for his boxing career",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Laughed": 5
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1624,6 +2095,10 @@
             "count": 1
           }
         ]
+      },
+      "topSeason": {
+        "name": "Summer",
+        "count": 195
       }
     },
     "Tom Munzel": {
@@ -1632,10 +2107,45 @@
       "reactionsGiven": 10197,
       "reactionsReceived": 7505,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "🚨 BREAKING NEWS 🚨 With the first pick in the 2025 Life Draft, the Munzel family selects… Baby Boy Rhyland John Munzel out of Mom’s Belly University! Scouting report: high energy, unpredictable shifts, elite nap game.",
-        "count": 20
-      },
+      "topReactedMessages": [
+        {
+          "text": "🚨 BREAKING NEWS 🚨 With the first pick in the 2025 Life Draft, the Munzel family selects… Baby Boy Rhyland John Munzel out of Mom’s Belly University! Scouting report: high energy, unpredictable shifts, elite nap game.",
+          "totalCount": 20,
+          "reactionsByType": {
+            "Loved": 20
+          }
+        },
+        {
+          "text": "Your boy just signed away 30 years to the bank!",
+          "totalCount": 12,
+          "reactionsByType": {
+            "Loved": 12
+          }
+        },
+        {
+          "text": "Can I get some addresses so I can send you fuckers a save the date",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "Merry Christmas to me I felt my kid kick for the first time this morning",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "Happy 4th you degens!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Emphasized": 3,
+            "Liked": 2,
+            "Loved": 3
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1747,6 +2257,10 @@
             "count": 9
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 5979
       }
     },
     "Harry Sunder": {
@@ -1755,10 +2269,48 @@
       "reactionsGiven": 13153,
       "reactionsReceived": 3076,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Got the score back today and I passed",
-        "count": 11
-      },
+      "topReactedMessages": [
+        {
+          "text": "Got the score back today and I passed",
+          "totalCount": 11,
+          "reactionsByType": {
+            "Emphasized": 1,
+            "Loved": 10
+          }
+        },
+        {
+          "text": "To everyone running the race, good luck tomorrow!!",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 2,
+            "Emphasized": 7
+          }
+        },
+        {
+          "text": "Not sure what happened, but congrats Tom!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Laughed": 8
+          }
+        },
+        {
+          "text": "Safe travels Kyle and Tom!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Emphasized": 8
+          }
+        },
+        {
+          "text": "You guys look great here and look like your having a lovely time!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Liked": 1,
+            "Emphasized": 2,
+            "Loved": 4,
+            "Laughed": 1
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1870,6 +2422,10 @@
             "count": 7
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 5590
       }
     },
     "Tanner": {
@@ -1878,10 +2434,47 @@
       "reactionsGiven": 1166,
       "reactionsReceived": 4115,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "Yoo guys so figured about time I sent out this message, I’m running with Team Imerman Angels for the 2025 Chicago Marathon in honor of my uncle who recently passed away and sending my page out to hopefully receive small donations if possible. Anything helps whether it’s a donation or sharing my page with others. No pressure and appreciate anything! Yall are always the homies! 🤝",
-        "count": 9
-      },
+      "topReactedMessages": [
+        {
+          "text": "Yoo guys so figured about time I sent out this message, I’m running with Team Imerman Angels for the 2025 Chicago Marathon in honor of my uncle who recently passed away and sending my page out to hopefully receive small donations if possible. Anything helps whether it’s a donation or sharing my page with others. No pressure and appreciate anything! Yall are always the homies! 🤝",
+          "totalCount": 9,
+          "reactionsByType": {
+            "Loved": 9
+          }
+        },
+        {
+          "text": "Me at tippin city hearing the ak’s go off across the battlefield again against my 1980 retro rent a paintball gun",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "Me at tippin city hearing the ak’s go off across the battlefield again against my 1980 retro rent a paintball gun",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "You’re late to the party buddy, I got off of work early",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 4,
+            "Loved": 2,
+            "Emphasized": 1
+          }
+        },
+        {
+          "text": "You’re late to the party buddy, I got off of work early",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 4,
+            "Loved": 2,
+            "Emphasized": 1
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -1993,6 +2586,10 @@
             "count": 2
           }
         ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 2292
       }
     },
     "all": {
@@ -2001,16 +2598,17 @@
       "reactionsGiven": 1,
       "reactionsReceived": 0,
       "favoriteReaction": "Loved",
-      "mostReactedMessage": {
-        "text": "",
-        "count": 0
-      },
+      "topReactedMessages": [],
       "topByReaction": {
         "Loved": [],
         "Liked": [],
         "Laughed": [],
         "Questioned": [],
         "Disliked": []
+      },
+      "topSeason": {
+        "name": "Summer",
+        "count": 0
       }
     },
     "Shai": {
@@ -2019,10 +2617,22 @@
       "reactionsGiven": 8,
       "reactionsReceived": 2,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "My meatballs are so swollen and my noodle is so wet and floppy",
-        "count": 1
-      },
+      "topReactedMessages": [
+        {
+          "text": "My meatballs are so swollen and my noodle is so wet and floppy",
+          "totalCount": 1,
+          "reactionsByType": {
+            "Loved": 1
+          }
+        },
+        {
+          "text": "My little macaroni weiner is yearning to get sloppy in some saucy cheese",
+          "totalCount": 1,
+          "reactionsByType": {
+            "Emphasized": 1
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [
           {
@@ -2034,6 +2644,10 @@
         "Laughed": [],
         "Questioned": [],
         "Disliked": []
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 3
       }
     },
     "Naomi": {
@@ -2042,10 +2656,15 @@
       "reactionsGiven": 4,
       "reactionsReceived": 3,
       "favoriteReaction": "Laughed",
-      "mostReactedMessage": {
-        "text": "I’ve retired the list days",
-        "count": 3
-      },
+      "topReactedMessages": [
+        {
+          "text": "I’ve retired the list days",
+          "totalCount": 3,
+          "reactionsByType": {
+            "Laughed": 3
+          }
+        }
+      ],
       "topByReaction": {
         "Loved": [],
         "Liked": [],
@@ -2065,6 +2684,10 @@
         ],
         "Questioned": [],
         "Disliked": []
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 3
       }
     }
   }

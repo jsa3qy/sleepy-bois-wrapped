@@ -234,7 +234,8 @@ users.forEach(user => {
         reactionTypesReceived: {},
         reactorsToMe: {},
         reactedTo: {},
-        mostReactedMessage: { text: '', count: 0 }
+        topReactedMessages: [],
+        seasonCounts: { Spring: 0, Summer: 0, Fall: 0, Winter: 0 }
     };
 });
 
@@ -248,16 +249,34 @@ messages.forEach(msg => {
     stats.messagesSent++;
     stats.charactersSent += (msg.text || '').length;
 
-    // Track most reacted message
-    const reactionCount = msg.reactions.length;
-    if (reactionCount > stats.mostReactedMessage.count && msg.text && msg.text.length > 0) {
-        // Skip system messages
+    // Track season
+    const msgDate = new Date(msg.timestamp);
+    if (!isNaN(msgDate)) {
+        const month = msgDate.getMonth(); // 0-11
+        // Spring: Mar-May (2-4), Summer: Jun-Aug (5-7), Fall: Sep-Nov (8-10), Winter: Dec-Feb (11,0,1)
+        if (month >= 2 && month <= 4) stats.seasonCounts.Spring++;
+        else if (month >= 5 && month <= 7) stats.seasonCounts.Summer++;
+        else if (month >= 8 && month <= 10) stats.seasonCounts.Fall++;
+        else stats.seasonCounts.Winter++;
+    }
+
+    // Track messages with reactions
+    if (msg.reactions.length > 0 && msg.text && msg.text.length > 0) {
         const lowerText = msg.text.toLowerCase();
         if (!lowerText.includes('this message responded to an earlier message') &&
             !lowerText.startsWith('sticker from') &&
             !lowerText.startsWith('normal sticker from') &&
             !lowerText.startsWith('/users/')) {
-            stats.mostReactedMessage = { text: msg.text, count: reactionCount };
+            // Group reactions by type
+            const reactionsByType = {};
+            msg.reactions.forEach(r => {
+                reactionsByType[r.type] = (reactionsByType[r.type] || 0) + 1;
+            });
+            stats.topReactedMessages.push({
+                text: msg.text,
+                totalCount: msg.reactions.length,
+                reactionsByType
+            });
         }
     }
 
@@ -338,14 +357,25 @@ Object.entries(userStats).forEach(([user, stats]) => {
             .slice(0, 5);
     });
 
+    // Find top season
+    let topSeason = { name: 'Summer', count: 0 };
+    Object.entries(stats.seasonCounts).forEach(([season, count]) => {
+        if (count > topSeason.count) {
+            topSeason = { name: season, count };
+        }
+    });
+
     userAnalytics[user] = {
         messagesSent: stats.messagesSent,
         charactersSent: stats.charactersSent,
         reactionsGiven: stats.reactionsGiven,
         reactionsReceived: stats.reactionsReceived,
         favoriteReaction,
-        mostReactedMessage: stats.mostReactedMessage,
-        topByReaction
+        topReactedMessages: stats.topReactedMessages
+            .sort((a, b) => b.totalCount - a.totalCount)
+            .slice(0, 5),
+        topByReaction,
+        topSeason
     };
 });
 
