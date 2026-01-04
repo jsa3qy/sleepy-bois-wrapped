@@ -487,7 +487,11 @@
             max-height: 70vh;
             overflow-y: auto;
             -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+            touch-action: pan-y;
             padding: 10px;
+            position: relative;
+            z-index: 60;
         }
 
         .top-message-item {
@@ -779,7 +783,7 @@
                                     <div class="top-message-item ${i === 0 ? 'top-message-first' : ''}">
                                         <div class="top-message-rank">#${i + 1}</div>
                                         <div class="top-message-content">
-                                            <div class="top-message-text">"${msg.text.length > 80 ? msg.text.substring(0, 80) + '...' : msg.text}"</div>
+                                            <div class="top-message-text">"${msg.text}"</div>
                                             <div class="top-message-reactions">
                                                 ${Object.entries(msg.reactionsByType).map(([type, count]) =>
                                                     `<span class="reaction-badge">${getReactionEmoji(type)} ${count}</span>`
