@@ -5,10 +5,16 @@ const path = require('path');
 
 // User name mappings - normalize different names to canonical versions
 const NAME_MAPPINGS = {
-    'Me': 'Ian Jaffe',
-    'ehrlichdev24@gmail.com': 'Josh E',
-    '+15166400631': 'Naomi',
-    '+12013642901': 'Shai',
+    'Me': 'Jesse',
+    '+17039639141': 'Adi',
+    '+15714990387': 'Andrew',
+    '+15209077478': 'Connor',
+    'gshellady23@gmail.com': 'Geoff',
+    '+15712089025': 'Morgan',
+    '+17737710842': 'Shubs',
+    'shubham.patel23@yahoo.com': 'Shubs',
+    '+17037324025': 'Steve',
+    '+15712293660': 'Will',
 };
 
 // Check for input file argument

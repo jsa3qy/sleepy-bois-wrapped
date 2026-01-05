@@ -1,1846 +1,434 @@
 {
   "meta": {
-    "totalMessages": 172656,
-    "totalUsers": 18,
+    "totalMessages": 10777,
+    "totalUsers": 9,
     "dateRange": {
-      "start": "2020-05-04T15:34:17.000Z",
-      "end": "2026-01-03T21:36:58.000Z",
-      "display": "May 2020 - Jan 2026"
+      "start": "2025-01-01T17:21:25.000Z",
+      "end": "2025-12-16T21:18:02.000Z",
+      "display": "Jan 2025 - Dec 2025"
     },
-    "generatedAt": "2026-01-04T23:45:05.662Z"
+    "generatedAt": "2026-01-05T04:54:19.411Z"
   },
   "groupStats": {
-    "totalMessages": 172656,
-    "totalCharacters": 8957264,
-    "totalReactions": 76845,
-    "totalUsers": 18,
-    "mostActiveDay": "Tuesday",
-    "busiestHour": "1 PM"
+    "totalMessages": 10777,
+    "totalCharacters": 545175,
+    "totalReactions": 6097,
+    "totalUsers": 9,
+    "mostActiveDay": "Monday",
+    "busiestHour": "7 AM"
   },
   "users": [
-    "Ian Jaffe",
-    "Matt Walsh",
-    "Jack Morris",
-    "Tom Munzel",
-    "Justin Barry",
-    "Harry Sunder",
-    "Kyle C",
-    "Tanner",
-    "Josh E",
-    "Matt McGovern",
-    "Sandy",
-    "Marc Pittinsky",
-    "Danny Talay",
-    "Elijah Judge",
-    "Alec Wall",
-    "Shai",
-    "Naomi"
+    "Jesse",
+    "Shubs",
+    "Adi",
+    "Geoff",
+    "Morgan",
+    "Steve",
+    "Will",
+    "Connor",
+    "Andrew"
   ],
   "leaderboards": {
     "messages": [
       {
-        "name": "Ian Jaffe",
-        "count": 31485
+        "name": "Jesse",
+        "count": 2673
       },
       {
-        "name": "Matt Walsh",
-        "count": 30880
+        "name": "Shubs",
+        "count": 2115
       },
       {
-        "name": "Jack Morris",
-        "count": 18902
+        "name": "Adi",
+        "count": 1778
       },
       {
-        "name": "Tom Munzel",
-        "count": 17553
+        "name": "Geoff",
+        "count": 917
       },
       {
-        "name": "Justin Barry",
-        "count": 14633
+        "name": "Morgan",
+        "count": 903
       },
       {
-        "name": "Harry Sunder",
-        "count": 13797
+        "name": "Steve",
+        "count": 878
       },
       {
-        "name": "Kyle C",
-        "count": 11313
+        "name": "Will",
+        "count": 775
       },
       {
-        "name": "Tanner",
-        "count": 7458
+        "name": "Connor",
+        "count": 540
       },
       {
-        "name": "Josh E",
-        "count": 5170
-      },
-      {
-        "name": "Matt McGovern",
-        "count": 5132
-      },
-      {
-        "name": "Sandy",
-        "count": 4900
-      },
-      {
-        "name": "Marc Pittinsky",
-        "count": 4555
-      },
-      {
-        "name": "Danny Talay",
-        "count": 4253
-      },
-      {
-        "name": "Elijah Judge",
-        "count": 2106
-      },
-      {
-        "name": "Alec Wall",
-        "count": 513
-      },
-      {
-        "name": "Shai",
-        "count": 3
-      },
-      {
-        "name": "Naomi",
-        "count": 3
+        "name": "Andrew",
+        "count": 198
       }
     ],
     "reactions": [
       {
-        "name": "Matt Walsh",
-        "count": 17970
+        "name": "Will",
+        "count": 1397
       },
       {
-        "name": "Harry Sunder",
-        "count": 13153
+        "name": "Shubs",
+        "count": 1179
       },
       {
-        "name": "Tom Munzel",
-        "count": 10197
+        "name": "Jesse",
+        "count": 1035
       },
       {
-        "name": "Justin Barry",
-        "count": 6188
+        "name": "Morgan",
+        "count": 757
       },
       {
-        "name": "Ian Jaffe",
-        "count": 5299
+        "name": "Adi",
+        "count": 597
       },
       {
-        "name": "Matt McGovern",
-        "count": 5044
+        "name": "Steve",
+        "count": 462
       },
       {
-        "name": "Jack Morris",
-        "count": 4276
+        "name": "Geoff",
+        "count": 440
       },
       {
-        "name": "Sandy",
-        "count": 3288
+        "name": "Connor",
+        "count": 176
       },
       {
-        "name": "Marc Pittinsky",
-        "count": 2905
-      },
-      {
-        "name": "Danny Talay",
-        "count": 2028
-      },
-      {
-        "name": "Kyle C",
-        "count": 1974
-      },
-      {
-        "name": "Elijah Judge",
-        "count": 1708
-      },
-      {
-        "name": "Tanner",
-        "count": 1166
-      },
-      {
-        "name": "Josh E",
-        "count": 979
-      },
-      {
-        "name": "Alec Wall",
-        "count": 657
-      },
-      {
-        "name": "Shai",
-        "count": 8
-      },
-      {
-        "name": "Naomi",
-        "count": 4
+        "name": "Andrew",
+        "count": 54
       }
     ]
   },
   "userAnalytics": {
-    "Marc Pittinsky": {
-      "messagesSent": 4555,
-      "charactersSent": 179339,
-      "reactionsGiven": 2905,
-      "reactionsReceived": 3370,
+    "Will": {
+      "messagesSent": 775,
+      "charactersSent": 29677,
+      "reactionsGiven": 1397,
+      "reactionsReceived": 228,
       "favoriteReaction": "Laughed",
       "topReactedMessages": [
         {
-          "text": "Y’all are the best",
-          "totalCount": 12,
+          "text": "You get laid off but first you have to solve a puzzle",
+          "totalCount": 6,
           "reactionsByType": {
-            "Loved": 12
+            "Laughed": 6
           }
         },
         {
-          "text": "Thanks everyone for coming last night it was incredible! Couldn’t ask for better friends to have by my side, can’t wait to celebrate the real thing",
-          "totalCount": 9,
+          "text": "You mean Elon?",
+          "totalCount": 5,
           "reactionsByType": {
-            "Loved": 9
+            "Laughed": 5
           }
         },
         {
-          "text": "Like for a truth is",
-          "totalCount": 9,
+          "text": "Was super into poison dart frogs as a kid",
+          "totalCount": 4,
           "reactionsByType": {
-            "Liked": 9
-          }
-        },
-        {
-          "text": "Yay I didn’t get laid off",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 9
-          }
-        },
-        {
-          "text": "Naomi said if I throw up I’m in the dog house",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 9
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Harry Sunder",
-            "count": 152
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 145
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 102
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 96
-          },
-          {
-            "name": "Sandy",
-            "count": 54
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 69
-          },
-          {
-            "name": "Justin Barry",
-            "count": 50
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 36
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 29
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 28
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 316
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 201
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 194
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 143
-          },
-          {
-            "name": "Justin Barry",
-            "count": 130
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 23
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 13
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 9
-          },
-          {
-            "name": "Jack Morris",
-            "count": 5
-          },
-          {
-            "name": "Josh E",
-            "count": 2
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Harry Sunder",
-            "count": 19
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 19
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 15
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 10
-          },
-          {
-            "name": "Jack Morris",
-            "count": 10
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 1726
-      }
-    },
-    "Josh E": {
-      "messagesSent": 5170,
-      "charactersSent": 195605,
-      "reactionsGiven": 979,
-      "reactionsReceived": 2390,
-      "favoriteReaction": "Emphasized",
-      "topReactedMessages": [
-        {
-          "text": "I wanna do backyard habachi one of the first weeks in July, would yall be down?",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Liked": 8,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "Weekend morning crew?",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Liked": 9
-          }
-        },
-        {
-          "text": "Who works today?",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Liked": 5,
-            "Laughed": 1,
-            "Disliked": 3
-          }
-        },
-        {
-          "text": "Kinda funny kinda gross We have a corporate outing today so mad people are in the office cuz we are going straight from work soon. First time I have seen more than like 3 or 4 people at a time, now that all the tech people are here it smells like BO and butt cheeks",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 8
-          }
-        },
-        {
-          "text": "When Kyle touches my inner thigh",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Emphasized": 1,
-            "Laughed": 7
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 141
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 75
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 74
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 67
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 40
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 88
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 36
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 34
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 29
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 26
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 218
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 183
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 105
-          },
-          {
-            "name": "Sandy",
-            "count": 64
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 42
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 9
-          },
-          {
-            "name": "Jack Morris",
-            "count": 5
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 4
-          },
-          {
-            "name": "Kyle C",
-            "count": 3
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 2
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Matt Walsh",
-            "count": 34
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 20
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 18
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 15
-          },
-          {
-            "name": "Jack Morris",
-            "count": 3
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 1799
-      }
-    },
-    "Jack Morris": {
-      "messagesSent": 18902,
-      "charactersSent": 1099845,
-      "reactionsGiven": 4276,
-      "reactionsReceived": 11201,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "nicole just got engaged !!",
-          "totalCount": 11,
-          "reactionsByType": {
-            "Loved": 11
-          }
-        },
-        {
-          "text": "the things we want most in life harry- condo in lb walsh- running marathon ian- 5 more min on the alarm clock tomorrow dan- tickets for the big game lfg!! marc- very blue mtn cans justin- kaatie and succulent penis mcgovern- wants a way out of this gc tom- freshly painted drywall kyle- fish n chips guvna josh- not to go alec- indie vibes tanner- longer legs sandy- his boys to go to ducking (not on my watch) elijah- bungo bash critical success",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 8,
+            "Laughed": 3,
             "Liked": 1
           }
         },
         {
-          "text": "can u just send a pic of your fucking feet",
-          "totalCount": 9,
+          "text": "Such a dystopian ad",
+          "totalCount": 4,
           "reactionsByType": {
-            "Laughed": 9
+            "Emphasized": 4
           }
         },
         {
-          "text": "mcgovern when he sees a text from any of us",
-          "totalCount": 8,
+          "text": "￼New short king pic dropped",
+          "totalCount": 4,
           "reactionsByType": {
-            "Laughed": 8
-          }
-        },
-        {
-          "text": "im almost home from wedding, traffic has been crazy in LB after i dropped ian off yesterday. Im on national now and still bumper to bumper.",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 8
+            "Laughed": 3,
+            "Emphasized": 1
           }
         }
       ],
       "topByReaction": {
         "Loved": [
           {
-            "name": "Matt Walsh",
-            "count": 352
+            "name": "Morgan",
+            "count": 7
           },
           {
-            "name": "Harry Sunder",
-            "count": 229
+            "name": "Adi",
+            "count": 7
           },
           {
-            "name": "Tom Munzel",
-            "count": 175
+            "name": "Shubs",
+            "count": 5
           },
           {
-            "name": "Matt McGovern",
-            "count": 106
+            "name": "Steve",
+            "count": 4
           },
           {
-            "name": "Ian Jaffe",
-            "count": 58
+            "name": "Jesse",
+            "count": 3
           }
         ],
         "Liked": [
           {
-            "name": "Matt Walsh",
-            "count": 291
+            "name": "Adi",
+            "count": 17
           },
           {
-            "name": "Justin Barry",
-            "count": 181
+            "name": "Jesse",
+            "count": 10
           },
           {
-            "name": "Harry Sunder",
-            "count": 102
+            "name": "Shubs",
+            "count": 5
           },
           {
-            "name": "Ian Jaffe",
-            "count": 81
+            "name": "Morgan",
+            "count": 3
           },
           {
-            "name": "Marc Pittinsky",
-            "count": 39
+            "name": "Geoff",
+            "count": 1
           }
         ],
         "Laughed": [
           {
-            "name": "Matt Walsh",
-            "count": 1992
+            "name": "Jesse",
+            "count": 29
           },
           {
-            "name": "Tom Munzel",
-            "count": 1060
+            "name": "Morgan",
+            "count": 27
           },
           {
-            "name": "Harry Sunder",
-            "count": 776
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 558
-          },
-          {
-            "name": "Elijah Judge",
-            "count": 340
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 50
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 24
-          },
-          {
-            "name": "Justin Barry",
-            "count": 13
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 10
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 8
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Harry Sunder",
-            "count": 61
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 59
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 22
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 21
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 19
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 5976
-      }
-    },
-    "Sandy": {
-      "messagesSent": 4900,
-      "charactersSent": 208398,
-      "reactionsGiven": 3288,
-      "reactionsReceived": 2558,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "BACK TO THE PIT YOU MIDGET!",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 8
-          }
-        },
-        {
-          "text": "Idk this is allowed but McGoverns dad was sitting at east school yelling at people to vote for Kamala",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 7,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "I just won 10k",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Loved": 8
-          }
-        },
-        {
-          "text": "Freshman year of college maybe a like a few weeks into school I slept walked into my bathroom, closed and locked the door, and when I woke up it was literally pitch black in the bathroom and I thought I woke up blind",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "I remember pushing josh off the bench in Jb’s backyard and him just being like nah I have to go home now this is terrible",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 65
-          },
-          {
-            "name": "Justin Barry",
-            "count": 55
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 48
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 48
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 43
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 66
-          },
-          {
-            "name": "Justin Barry",
+            "name": "Shubs",
             "count": 25
           },
           {
-            "name": "Matt McGovern",
-            "count": 19
-          },
-          {
-            "name": "Josh E",
+            "name": "Adi",
             "count": 13
           },
           {
-            "name": "Ian Jaffe",
+            "name": "Steve",
             "count": 11
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 303
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 233
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 179
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 136
-          },
-          {
-            "name": "Justin Barry",
-            "count": 108
           }
         ],
         "Questioned": [
           {
-            "name": "Matt Walsh",
-            "count": 10
-          },
-          {
-            "name": "Jack Morris",
-            "count": 6
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 3
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 2
-          },
-          {
-            "name": "Marc Pittinsky",
+            "name": "Morgan",
             "count": 1
           }
         ],
         "Disliked": [
           {
-            "name": "Matt Walsh",
-            "count": 13
+            "name": "Shubs",
+            "count": 1
           },
           {
-            "name": "Josh E",
-            "count": 8
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 7
-          },
-          {
-            "name": "Jack Morris",
-            "count": 7
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 4
+            "name": "Steve",
+            "count": 1
           }
         ]
       },
       "topSeason": {
         "name": "Fall",
-        "count": 1987
+        "count": 223
       }
     },
-    "Matt Walsh": {
-      "messagesSent": 30880,
-      "charactersSent": 1582185,
-      "reactionsGiven": 17970,
-      "reactionsReceived": 13829,
-      "favoriteReaction": "Laughed",
+    "Geoff": {
+      "messagesSent": 917,
+      "charactersSent": 41877,
+      "reactionsGiven": 440,
+      "reactionsReceived": 507,
+      "favoriteReaction": "Loved",
       "topReactedMessages": [
         {
-          "text": "You mean yanny??",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 9
-          }
-        },
-        {
-          "text": "You mean yanny??",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 9
-          }
-        },
-        {
-          "text": "Have a great honeymoon Tom!",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 1,
-            "Emphasized": 8
-          }
-        },
-        {
-          "text": "Leggggo Leenie and I got approved for our apartment",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 9
-          }
-        },
-        {
-          "text": "British people when it’s 101 degrees Celsius and their skin is melting off their body Right Whats all this then",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 8
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Harry Sunder",
-            "count": 228
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 192
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 161
-          },
-          {
-            "name": "Sandy",
-            "count": 123
-          },
-          {
-            "name": "Jack Morris",
-            "count": 111
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Justin Barry",
-            "count": 215
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 192
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 111
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 111
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 84
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Tom Munzel",
-            "count": 1686
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 1191
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 823
-          },
-          {
-            "name": "Justin Barry",
-            "count": 694
-          },
-          {
-            "name": "Jack Morris",
-            "count": 549
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Harry Sunder",
-            "count": 41
-          },
-          {
-            "name": "Jack Morris",
-            "count": 27
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 24
-          },
-          {
-            "name": "Kyle C",
-            "count": 23
-          },
-          {
-            "name": "Justin Barry",
-            "count": 22
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Harry Sunder",
-            "count": 57
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 44
-          },
-          {
-            "name": "Jack Morris",
-            "count": 33
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 21
-          },
-          {
-            "name": "Justin Barry",
-            "count": 19
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 10253
-      }
-    },
-    "Matt McGovern": {
-      "messagesSent": 5132,
-      "charactersSent": 242842,
-      "reactionsGiven": 5044,
-      "reactionsReceived": 2692,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "Tan man !! Congrats on the PR in the half - youre a beast. Enjoy those cold beers 🍻",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Emphasized": 7,
-            "Loved": 2
-          }
-        },
-        {
-          "text": "The post wedding blues hit. When all of the boys are together / significant others, its always the best night",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Emphasized": 8,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "Are people working friday?",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Disliked": 3,
-            "Laughed": 2,
-            "Liked": 2
-          }
-        },
-        {
-          "text": "I need a GUINNESS ASAP!",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Loved": 5,
-            "Emphasized": 2
-          }
-        },
-        {
-          "text": "Its all over",
+          "text": "Happy birthday Shubs !",
           "totalCount": 6,
           "reactionsByType": {
-            "Emphasized": 3,
-            "Laughed": 3
+            "Loved": 6
+          }
+        },
+        {
+          "text": "Happy birthday!!",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 6
+          }
+        },
+        {
+          "text": "Been an eventful night for Oscar (one of our cats) - caught a cockroach - ran around the apartment growling hiding from anyone trying to take his cockroach - I tempted it out with a wand toy - I let him be while I threw it away - came back like 30 minutes later to our office where the wand toy string was gone (about 1 ft) - took him to emergency string vet - waited 1.5 hours - vet induced vomit for $350  She just came out with a clear bag containing the string AND a macbook J key  About a month ago left my laptop open on my desk to run an errand, came back and my J key was gone and nowhere to be seen. Assumed a cat ripped it out, but never imagined he’d eat it… and still be in his stomach a month later???",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Laughed": 1,
+            "Emphasized": 4
+          }
+        },
+        {
+          "text": "￼￼￼￼I want to be this cat",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Loved": 5
+          }
+        },
+        {
+          "text": "￼￼￼￼￼￼￼￼￼￼￼￼￼a random slovenia (and bonus venice) trip photo dump!",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Loved": 5
           }
         }
       ],
       "topByReaction": {
         "Loved": [
           {
-            "name": "Harry Sunder",
-            "count": 70
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 68
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 40
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 38
-          },
-          {
-            "name": "Tanner",
-            "count": 32
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 73
-          },
-          {
-            "name": "Justin Barry",
-            "count": 57
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 42
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 20
-          },
-          {
-            "name": "Kyle C",
-            "count": 15
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 219
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 160
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 147
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 142
-          },
-          {
-            "name": "Justin Barry",
-            "count": 125
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 13
-          },
-          {
-            "name": "Jack Morris",
-            "count": 3
-          },
-          {
-            "name": "Kyle C",
-            "count": 3
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 2
-          },
-          {
-            "name": "Justin Barry",
-            "count": 1
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Matt Walsh",
-            "count": 9
-          },
-          {
-            "name": "Jack Morris",
-            "count": 7
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 7
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 4
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 4
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 1413
-      }
-    },
-    "Elijah Judge": {
-      "messagesSent": 2106,
-      "charactersSent": 118546,
-      "reactionsGiven": 1708,
-      "reactionsReceived": 1710,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "only reasonable time to cry as a man is when the beer cooler is empty get it together",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 2,
-            "Emphasized": 4,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "only reasonable time to cry as a man is when the beer cooler is empty get it together",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 2,
-            "Emphasized": 4,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "okay ill put my cock back in",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "okay ill put my cock back in",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "omg just remembered i had a dream where sandy came up to me and mcgovern but he was black now and i started calling him sandisimo",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 6,
-            "Liked": 1
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 27
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 21
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 19
-          },
-          {
-            "name": "Justin Barry",
-            "count": 16
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 16
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Justin Barry",
-            "count": 11
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 10
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 7
-          },
-          {
-            "name": "Jack Morris",
-            "count": 4
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 4
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 318
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 244
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 174
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 115
-          },
-          {
-            "name": "Jack Morris",
-            "count": 111
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Tom Munzel",
-            "count": 3
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 3
-          },
-          {
-            "name": "Jack Morris",
-            "count": 1
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 1
-          },
-          {
-            "name": "Josh E",
-            "count": 1
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Harry Sunder",
-            "count": 5
-          },
-          {
-            "name": "Jack Morris",
-            "count": 2
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 1
-          },
-          {
-            "name": "Kyle C",
-            "count": 1
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Summer",
-        "count": 670
-      }
-    },
-    "Ian Jaffe": {
-      "messagesSent": 31485,
-      "charactersSent": 1489155,
-      "reactionsGiven": 5299,
-      "reactionsReceived": 8358,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "Officially out of the job jungle",
-          "totalCount": 10,
-          "reactionsByType": {
-            "Loved": 10
-          }
-        },
-        {
-          "text": "Elijah im really sorry about your grandma. My condolences brother",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Emphasized": 8,
-            "Loved": 1
-          }
-        },
-        {
-          "text": "That was so much fucking fun",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Emphasized": 8
-          }
-        },
-        {
-          "text": "I got day drunk",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "Tom make sure to tell meg happy birthday for me",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Emphasized": 7
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Harry Sunder",
-            "count": 172
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 153
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 99
-          },
-          {
-            "name": "Jack Morris",
-            "count": 70
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 69
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 172
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 169
-          },
-          {
-            "name": "Danny Talay",
+            "name": "Morgan",
             "count": 36
           },
           {
-            "name": "Matt McGovern",
-            "count": 34
+            "name": "Will",
+            "count": 33
           },
           {
-            "name": "Justin Barry",
-            "count": 34
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Tom Munzel",
-            "count": 1063
+            "name": "Adi",
+            "count": 28
           },
           {
-            "name": "Harry Sunder",
-            "count": 979
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 747
-          },
-          {
-            "name": "Jack Morris",
-            "count": 396
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 186
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 135
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 65
-          },
-          {
-            "name": "Jack Morris",
-            "count": 56
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 31
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 15
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Harry Sunder",
-            "count": 84
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 53
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 47
-          },
-          {
-            "name": "Kyle C",
-            "count": 26
-          },
-          {
-            "name": "Jack Morris",
+            "name": "Jesse",
             "count": 21
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 10480
-      }
-    },
-    "Kyle C": {
-      "messagesSent": 11313,
-      "charactersSent": 604436,
-      "reactionsGiven": 1974,
-      "reactionsReceived": 4419,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "If we were all anime/ manga characters Moo - gojo Jb - might guy Walsg - eren jaeger Sandy - meliodas Al - rintoro okabe Marc - Naruto Ian - Edward elric Tanner - dio brando Hosh - sasuke Harry -  Ichigo kurosaki Tom - luffy Jack - guts Ej-  usopp Dan - choji or light yagami Kyle - sukuna (but really Gintoki)",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 2,
-            "Liked": 2,
-            "Loved": 3,
-            "Disliked": 2
-          }
-        },
-        {
-          "text": "Yup I’m officially an uncle",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Loved": 7
-          }
-        },
-        {
-          "text": "Ngl if u asked me at 13 if Jack would have a job where he can fist fight lunatics, I wouldn’t have been shocked",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "Printed 1000 of these and will be carrying them out when going to pubs and bars to place in front of random ppl",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "U look good hosh",
-          "totalCount": 6,
-          "reactionsByType": {
-            "Loved": 1,
-            "Emphasized": 5
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 81
           },
           {
-            "name": "Harry Sunder",
-            "count": 61
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 58
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 42
-          },
-          {
-            "name": "Danny Talay",
-            "count": 37
+            "name": "Shubs",
+            "count": 21
           }
         ],
         "Liked": [
           {
-            "name": "Matt Walsh",
-            "count": 110
+            "name": "Adi",
+            "count": 23
           },
           {
-            "name": "Justin Barry",
-            "count": 56
+            "name": "Jesse",
+            "count": 20
           },
           {
-            "name": "Matt McGovern",
-            "count": 53
+            "name": "Shubs",
+            "count": 15
           },
           {
-            "name": "Harry Sunder",
-            "count": 47
+            "name": "Will",
+            "count": 9
           },
           {
-            "name": "Ian Jaffe",
-            "count": 27
+            "name": "Steve",
+            "count": 7
           }
         ],
         "Laughed": [
           {
-            "name": "Matt Walsh",
-            "count": 497
+            "name": "Shubs",
+            "count": 39
           },
           {
-            "name": "Tom Munzel",
-            "count": 367
+            "name": "Will",
+            "count": 35
           },
           {
-            "name": "Harry Sunder",
-            "count": 282
+            "name": "Jesse",
+            "count": 20
           },
           {
-            "name": "Ian Jaffe",
-            "count": 197
+            "name": "Steve",
+            "count": 12
           },
           {
-            "name": "Matt McGovern",
-            "count": 117
+            "name": "Morgan",
+            "count": 9
           }
         ],
         "Questioned": [
           {
-            "name": "Matt Walsh",
-            "count": 20
+            "name": "Morgan",
+            "count": 1
           },
           {
-            "name": "Jack Morris",
-            "count": 8
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 7
-          },
-          {
-            "name": "Justin Barry",
-            "count": 6
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 6
+            "name": "Adi",
+            "count": 1
           }
         ],
         "Disliked": [
           {
-            "name": "Ian Jaffe",
-            "count": 29
+            "name": "Steve",
+            "count": 4
           },
           {
-            "name": "Matt Walsh",
-            "count": 20
+            "name": "Will",
+            "count": 3
           },
           {
-            "name": "Matt McGovern",
-            "count": 19
+            "name": "Morgan",
+            "count": 2
           },
           {
-            "name": "Jack Morris",
-            "count": 16
+            "name": "Jesse",
+            "count": 1
           },
           {
-            "name": "Harry Sunder",
-            "count": 15
+            "name": "Shubs",
+            "count": 1
           }
         ]
       },
       "topSeason": {
         "name": "Fall",
-        "count": 4624
+        "count": 256
       }
     },
-    "Justin Barry": {
-      "messagesSent": 14633,
-      "charactersSent": 850493,
-      "reactionsGiven": 6188,
-      "reactionsReceived": 7998,
-      "favoriteReaction": "Laughed",
+    "Adi": {
+      "messagesSent": 1778,
+      "charactersSent": 104448,
+      "reactionsGiven": 597,
+      "reactionsReceived": 1228,
+      "favoriteReaction": "Liked",
       "topReactedMessages": [
         {
-          "text": "Like this message if Jack is also your friend",
-          "totalCount": 13,
+          "text": "Shubs 🤝 Passengers on the Titanic",
+          "totalCount": 7,
           "reactionsByType": {
-            "Liked": 12,
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "That is Frank",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "Black tie Virginia wedding in August? You have no responsibilities whatsoever — showing up is going above and beyond",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 1,
+            "Laughed": 5
+          }
+        },
+        {
+          "text": "Marfa, TX core",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 5,
             "Loved": 1
           }
         },
         {
-          "text": "I’ll send balls pic if I get 8 likes on this message",
-          "totalCount": 11,
-          "reactionsByType": {
-            "Liked": 9,
-            "Disliked": 2
-          }
-        },
-        {
-          "text": "Can you guys please like this message?",
-          "totalCount": 10,
-          "reactionsByType": {
-            "Liked": 5,
-            "Laughed": 3,
-            "Questioned": 1,
-            "Disliked": 1
-          }
-        },
-        {
-          "text": "If we all had new jobs Harry Congressional Librarian Yarn Egg Watcher Jack Astral Consultant Tom  Monster truck mechanic Marc Rollercoaster test pilot Tanner Spelunker / Cave Goblin bounty hunter EJ The Egg Being Watched Moo Apple sauce health inspector Josh Pokemon name creator Alec Tuna Tartarer Dan Determines if a surface is sticky or not sticky for the global elites Sandy Male stripper for horny bachelorette parties",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 9
-          }
-        },
-        {
-          "text": "Someone broke in and put two more next to them 😹",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Laughed": 9
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 196
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 120
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 106
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 105
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 48
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 167
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 89
-          },
-          {
-            "name": "Jack Morris",
-            "count": 57
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 54
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 49
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 1441
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 636
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 615
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 357
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 348
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Matt Walsh",
-            "count": 47
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 32
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 23
-          },
-          {
-            "name": "Jack Morris",
-            "count": 15
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 12
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Matt Walsh",
-            "count": 77
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 71
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 69
-          },
-          {
-            "name": "Jack Morris",
-            "count": 38
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 33
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 4674
-      }
-    },
-    "Danny Talay": {
-      "messagesSent": 4253,
-      "charactersSent": 242237,
-      "reactionsGiven": 2028,
-      "reactionsReceived": 3234,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "Like this message if you are interested in going to see dune 2 at the above imax theater location on the date and time specified",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Liked": 8
-          }
-        },
-        {
-          "text": "Marc voted against releasing the files",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 5,
-            "Emphasized": 2
-          }
-        },
-        {
-          "text": "I was driving with my airbag light on and I was like “that’s strange that I’ve never noticed the airbag light before” and then I convinced myself it means the airbag is working",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "https://x.com/AutismCapital/status/2002130326081188279?s=46 Autism Capital 🧩 (@AutismCapital) 7K likes · 115 replies WINNIE NOOOOO 😭",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "Sandy looks like an abnormal titan now compared to that pic",
+          "text": "Though arguably the best way to slow down Israel’s military was to make them use Microsoft Azure",
           "totalCount": 6,
           "reactionsByType": {
             "Laughed": 6
@@ -1850,298 +438,163 @@
       "topByReaction": {
         "Loved": [
           {
-            "name": "Matt Walsh",
-            "count": 75
+            "name": "Morgan",
+            "count": 62
           },
           {
-            "name": "Harry Sunder",
-            "count": 44
+            "name": "Will",
+            "count": 51
           },
           {
-            "name": "Matt McGovern",
-            "count": 35
+            "name": "Shubs",
+            "count": 46
           },
           {
-            "name": "Jack Morris",
-            "count": 30
+            "name": "Geoff",
+            "count": 42
           },
           {
-            "name": "Tanner",
-            "count": 19
+            "name": "Steve",
+            "count": 33
           }
         ],
         "Liked": [
           {
-            "name": "Matt Walsh",
-            "count": 70
+            "name": "Jesse",
+            "count": 69
           },
           {
-            "name": "Harry Sunder",
+            "name": "Shubs",
+            "count": 50
+          },
+          {
+            "name": "Morgan",
             "count": 25
           },
           {
-            "name": "Ian Jaffe",
-            "count": 20
+            "name": "Will",
+            "count": 23
           },
           {
-            "name": "Justin Barry",
-            "count": 11
-          },
-          {
-            "name": "Kyle C",
-            "count": 11
+            "name": "Geoff",
+            "count": 15
           }
         ],
         "Laughed": [
           {
-            "name": "Matt Walsh",
-            "count": 522
+            "name": "Jesse",
+            "count": 150
           },
           {
-            "name": "Harry Sunder",
-            "count": 229
+            "name": "Shubs",
+            "count": 140
           },
           {
-            "name": "Tom Munzel",
-            "count": 208
+            "name": "Will",
+            "count": 107
           },
           {
-            "name": "Ian Jaffe",
-            "count": 195
+            "name": "Morgan",
+            "count": 65
           },
           {
-            "name": "Justin Barry",
-            "count": 124
+            "name": "Steve",
+            "count": 39
           }
         ],
         "Questioned": [
           {
-            "name": "Matt Walsh",
-            "count": 8
-          },
-          {
-            "name": "Justin Barry",
-            "count": 4
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 2
-          },
-          {
-            "name": "Sandy",
+            "name": "Steve",
             "count": 1
           },
           {
-            "name": "Ian Jaffe",
+            "name": "Jesse",
+            "count": 1
+          },
+          {
+            "name": "Morgan",
+            "count": 1
+          },
+          {
+            "name": "Connor",
+            "count": 1
+          },
+          {
+            "name": "Geoff",
             "count": 1
           }
         ],
         "Disliked": [
           {
-            "name": "Kyle C",
-            "count": 7
+            "name": "Will",
+            "count": 6
           },
           {
-            "name": "Ian Jaffe",
-            "count": 5
-          },
-          {
-            "name": "Matt McGovern",
+            "name": "Jesse",
             "count": 4
           },
           {
-            "name": "Jack Morris",
-            "count": 3
+            "name": "Steve",
+            "count": 2
           },
           {
-            "name": "Justin Barry",
+            "name": "Geoff",
             "count": 2
+          },
+          {
+            "name": "Shubs",
+            "count": 1
           }
         ]
       },
       "topSeason": {
         "name": "Fall",
-        "count": 1274
+        "count": 542
       }
     },
-    "Alec Wall": {
-      "messagesSent": 513,
-      "charactersSent": 28619,
-      "reactionsGiven": 657,
-      "reactionsReceived": 385,
+    "Shubs": {
+      "messagesSent": 2115,
+      "charactersSent": 97486,
+      "reactionsGiven": 1179,
+      "reactionsReceived": 1107,
       "favoriteReaction": "Laughed",
       "topReactedMessages": [
         {
-          "text": "At my wedding I’m gonna ask people to do a survey for the music but then whatever they put they have to sing karaoke and that will be the entertainment for the evening",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Laughed": 7
-          }
-        },
-        {
-          "text": "Anneliese 3:28 :)",
-          "totalCount": 7,
-          "reactionsByType": {
-            "Loved": 7
-          }
-        },
-        {
-          "text": "Kyle it’s okay you can just admit you pissed the bed",
-          "totalCount": 6,
-          "reactionsByType": {
-            "Emphasized": 1,
-            "Laughed": 5
-          }
-        },
-        {
-          "text": "McDonald’s ball pit 8am",
-          "totalCount": 5,
-          "reactionsByType": {
-            "Loved": 1,
-            "Laughed": 4
-          }
-        },
-        {
-          "text": "Hey but if Tyson loses it’s probably also game over for his boxing career",
-          "totalCount": 5,
-          "reactionsByType": {
-            "Laughed": 5
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 25
-          },
-          {
-            "name": "Jack Morris",
-            "count": 8
-          },
-          {
-            "name": "Justin Barry",
-            "count": 8
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 6
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 4
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 22
-          },
-          {
-            "name": "Justin Barry",
-            "count": 6
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 5
-          },
-          {
-            "name": "Tanner",
-            "count": 4
-          },
-          {
-            "name": "Jack Morris",
-            "count": 3
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 33
-          },
-          {
-            "name": "Justin Barry",
-            "count": 28
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 28
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 19
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 12
-          }
-        ],
-        "Questioned": [],
-        "Disliked": [
-          {
-            "name": "Jack Morris",
-            "count": 4
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 4
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 2
-          },
-          {
-            "name": "Danny Talay",
-            "count": 1
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Summer",
-        "count": 195
-      }
-    },
-    "Tom Munzel": {
-      "messagesSent": 17553,
-      "charactersSent": 1012880,
-      "reactionsGiven": 10197,
-      "reactionsReceived": 7505,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "🚨 BREAKING NEWS 🚨 With the first pick in the 2025 Life Draft, the Munzel family selects… Baby Boy Rhyland John Munzel out of Mom’s Belly University! Scouting report: high energy, unpredictable shifts, elite nap game.",
-          "totalCount": 20,
-          "reactionsByType": {
-            "Loved": 20
-          }
-        },
-        {
-          "text": "Your boy just signed away 30 years to the bank!",
-          "totalCount": 12,
-          "reactionsByType": {
-            "Loved": 12
-          }
-        },
-        {
-          "text": "Can I get some addresses so I can send you fuckers a save the date",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 9
-          }
-        },
-        {
-          "text": "Merry Christmas to me I felt my kid kick for the first time this morning",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 9
-          }
-        },
-        {
-          "text": "Happy 4th you degens!",
+          "text": "hap birth big dawg!!",
           "totalCount": 8,
           "reactionsByType": {
+            "Loved": 6,
+            "Emphasized": 2
+          }
+        },
+        {
+          "text": "Happy birth Jess !",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Emphasized": 1,
+            "Loved": 6
+          }
+        },
+        {
+          "text": "￼I did not slip a single one of these into conversation but we did look dapper",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 5,
+            "Laughed": 1
+          }
+        },
+        {
+          "text": "Will and I just saw kenji at our farmers market",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 6
+          }
+        },
+        {
+          "text": "￼Mom just sent me a pic of her and my dad as kids. Ngl I didn't really know how much I looked like my dad but damn I really thought that was me",
+          "totalCount": 6,
+          "reactionsByType": {
             "Emphasized": 3,
-            "Liked": 2,
             "Loved": 3
           }
         }
@@ -2149,545 +602,841 @@
       "topByReaction": {
         "Loved": [
           {
-            "name": "Harry Sunder",
-            "count": 223
+            "name": "Will",
+            "count": 92
           },
           {
-            "name": "Matt Walsh",
-            "count": 191
-          },
-          {
-            "name": "Justin Barry",
-            "count": 138
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 80
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 75
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 151
-          },
-          {
-            "name": "Justin Barry",
-            "count": 114
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 103
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 49
-          },
-          {
-            "name": "Jack Morris",
-            "count": 42
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 823
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 759
-          },
-          {
-            "name": "Justin Barry",
-            "count": 371
-          },
-          {
-            "name": "Sandy",
-            "count": 228
-          },
-          {
-            "name": "Jack Morris",
-            "count": 177
-          }
-        ],
-        "Questioned": [
-          {
-            "name": "Harry Sunder",
-            "count": 18
-          },
-          {
-            "name": "Matt Walsh",
-            "count": 16
-          },
-          {
-            "name": "Jack Morris",
-            "count": 7
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 5
-          },
-          {
-            "name": "Kyle C",
-            "count": 4
-          }
-        ],
-        "Disliked": [
-          {
-            "name": "Matt Walsh",
-            "count": 27
-          },
-          {
-            "name": "Harry Sunder",
-            "count": 26
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 18
-          },
-          {
-            "name": "Jack Morris",
-            "count": 13
-          },
-          {
-            "name": "Kyle C",
-            "count": 9
-          }
-        ]
-      },
-      "topSeason": {
-        "name": "Fall",
-        "count": 5979
-      }
-    },
-    "Harry Sunder": {
-      "messagesSent": 13797,
-      "charactersSent": 646698,
-      "reactionsGiven": 13153,
-      "reactionsReceived": 3076,
-      "favoriteReaction": "Laughed",
-      "topReactedMessages": [
-        {
-          "text": "Got the score back today and I passed",
-          "totalCount": 11,
-          "reactionsByType": {
-            "Emphasized": 1,
-            "Loved": 10
-          }
-        },
-        {
-          "text": "To everyone running the race, good luck tomorrow!!",
-          "totalCount": 9,
-          "reactionsByType": {
-            "Loved": 2,
-            "Emphasized": 7
-          }
-        },
-        {
-          "text": "Not sure what happened, but congrats Tom!",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Laughed": 8
-          }
-        },
-        {
-          "text": "Safe travels Kyle and Tom!",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Emphasized": 8
-          }
-        },
-        {
-          "text": "You guys look great here and look like your having a lovely time!",
-          "totalCount": 8,
-          "reactionsByType": {
-            "Liked": 1,
-            "Emphasized": 2,
-            "Loved": 4,
-            "Laughed": 1
-          }
-        }
-      ],
-      "topByReaction": {
-        "Loved": [
-          {
-            "name": "Matt Walsh",
-            "count": 118
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 70
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 51
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 43
-          },
-          {
-            "name": "Justin Barry",
-            "count": 40
-          }
-        ],
-        "Liked": [
-          {
-            "name": "Matt Walsh",
-            "count": 114
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 35
-          },
-          {
-            "name": "Justin Barry",
-            "count": 33
-          },
-          {
-            "name": "Marc Pittinsky",
-            "count": 22
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 21
-          }
-        ],
-        "Laughed": [
-          {
-            "name": "Matt Walsh",
-            "count": 256
-          },
-          {
-            "name": "Tom Munzel",
-            "count": 166
-          },
-          {
-            "name": "Justin Barry",
-            "count": 125
-          },
-          {
-            "name": "Jack Morris",
+            "name": "Morgan",
             "count": 50
           },
           {
-            "name": "Matt McGovern",
-            "count": 49
+            "name": "Geoff",
+            "count": 44
+          },
+          {
+            "name": "Steve",
+            "count": 38
+          },
+          {
+            "name": "Jesse",
+            "count": 38
+          }
+        ],
+        "Liked": [
+          {
+            "name": "Jesse",
+            "count": 43
+          },
+          {
+            "name": "Adi",
+            "count": 42
+          },
+          {
+            "name": "Will",
+            "count": 29
+          },
+          {
+            "name": "Geoff",
+            "count": 19
+          },
+          {
+            "name": "Morgan",
+            "count": 12
+          }
+        ],
+        "Laughed": [
+          {
+            "name": "Will",
+            "count": 151
+          },
+          {
+            "name": "Jesse",
+            "count": 117
+          },
+          {
+            "name": "Morgan",
+            "count": 60
+          },
+          {
+            "name": "Steve",
+            "count": 27
+          },
+          {
+            "name": "Connor",
+            "count": 21
           }
         ],
         "Questioned": [
           {
-            "name": "Matt Walsh",
-            "count": 30
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 13
-          },
-          {
-            "name": "Jack Morris",
-            "count": 3
-          },
-          {
-            "name": "Tom Munzel",
+            "name": "Geoff",
             "count": 2
           },
           {
-            "name": "Kyle C",
+            "name": "Jesse",
             "count": 2
+          },
+          {
+            "name": "Andrew",
+            "count": 2
+          },
+          {
+            "name": "Steve",
+            "count": 1
+          },
+          {
+            "name": "Connor",
+            "count": 1
           }
         ],
         "Disliked": [
           {
-            "name": "Ian Jaffe",
-            "count": 27
+            "name": "Will",
+            "count": 11
           },
           {
-            "name": "Matt Walsh",
-            "count": 20
-          },
-          {
-            "name": "Matt McGovern",
-            "count": 8
-          },
-          {
-            "name": "Tom Munzel",
+            "name": "Steve",
             "count": 7
           },
           {
-            "name": "Kyle C",
-            "count": 7
+            "name": "Morgan",
+            "count": 2
+          },
+          {
+            "name": "Geoff",
+            "count": 1
+          },
+          {
+            "name": "Jesse",
+            "count": 1
           }
         ]
       },
       "topSeason": {
-        "name": "Fall",
-        "count": 5590
+        "name": "Winter",
+        "count": 639
       }
     },
-    "Tanner": {
-      "messagesSent": 7458,
-      "charactersSent": 455673,
-      "reactionsGiven": 1166,
-      "reactionsReceived": 4115,
+    "Steve": {
+      "messagesSent": 878,
+      "charactersSent": 41473,
+      "reactionsGiven": 462,
+      "reactionsReceived": 462,
       "favoriteReaction": "Laughed",
       "topReactedMessages": [
         {
-          "text": "Yoo guys so figured about time I sent out this message, I’m running with Team Imerman Angels for the 2025 Chicago Marathon in honor of my uncle who recently passed away and sending my page out to hopefully receive small donations if possible. Anything helps whether it’s a donation or sharing my page with others. No pressure and appreciate anything! Yall are always the homies! 🤝",
-          "totalCount": 9,
+          "text": "￼￼￼￼￼￼￼￼",
+          "totalCount": 6,
           "reactionsByType": {
-            "Loved": 9
+            "Loved": 6
           }
         },
         {
-          "text": "Me at tippin city hearing the ak’s go off across the battlefield again against my 1980 retro rent a paintball gun",
-          "totalCount": 7,
+          "text": "Happy Thanksgiving everyone, love y’all 🫶🏻🦃",
+          "totalCount": 6,
           "reactionsByType": {
-            "Laughed": 7
+            "Loved": 6
           }
         },
         {
-          "text": "Me at tippin city hearing the ak’s go off across the battlefield again against my 1980 retro rent a paintball gun",
-          "totalCount": 7,
+          "text": "She’s good! Upstate right now for a friend’s birthday weekend, but we’re flying down to cville on Saturday for a wedding and then heading to the lake for a few days",
+          "totalCount": 5,
           "reactionsByType": {
-            "Laughed": 7
+            "Emphasized": 1,
+            "Loved": 4
           }
         },
         {
-          "text": "You’re late to the party buddy, I got off of work early",
-          "totalCount": 7,
+          "text": "https://x.com/ezraklein/status/1965887366683652146?s=46",
+          "totalCount": 5,
           "reactionsByType": {
-            "Laughed": 4,
-            "Loved": 2,
-            "Emphasized": 1
+            "Emphasized": 5
           }
         },
         {
-          "text": "You’re late to the party buddy, I got off of work early",
-          "totalCount": 7,
+          "text": "Just going to dinner with Hannah! And then doing a party tomorrow night at a bar near me",
+          "totalCount": 5,
           "reactionsByType": {
-            "Laughed": 4,
-            "Loved": 2,
-            "Emphasized": 1
+            "Loved": 5
           }
         }
       ],
       "topByReaction": {
         "Loved": [
           {
-            "name": "Harry Sunder",
-            "count": 165
+            "name": "Will",
+            "count": 31
           },
           {
-            "name": "Matt Walsh",
-            "count": 138
+            "name": "Morgan",
+            "count": 25
           },
           {
-            "name": "Matt McGovern",
-            "count": 100
+            "name": "Shubs",
+            "count": 17
           },
           {
-            "name": "Justin Barry",
-            "count": 64
+            "name": "Jesse",
+            "count": 13
           },
           {
-            "name": "Tom Munzel",
-            "count": 63
+            "name": "Geoff",
+            "count": 11
           }
         ],
         "Liked": [
           {
-            "name": "Matt Walsh",
-            "count": 108
+            "name": "Jesse",
+            "count": 36
           },
           {
-            "name": "Harry Sunder",
-            "count": 53
+            "name": "Adi",
+            "count": 30
           },
           {
-            "name": "Ian Jaffe",
-            "count": 39
+            "name": "Shubs",
+            "count": 19
           },
           {
-            "name": "Justin Barry",
-            "count": 32
+            "name": "Morgan",
+            "count": 10
           },
           {
-            "name": "Matt McGovern",
-            "count": 27
+            "name": "Will",
+            "count": 8
           }
         ],
         "Laughed": [
           {
-            "name": "Matt Walsh",
-            "count": 463
+            "name": "Will",
+            "count": 40
           },
           {
-            "name": "Tom Munzel",
-            "count": 286
+            "name": "Shubs",
+            "count": 20
           },
           {
-            "name": "Harry Sunder",
-            "count": 268
+            "name": "Morgan",
+            "count": 19
           },
           {
-            "name": "Justin Barry",
-            "count": 131
+            "name": "Jesse",
+            "count": 15
           },
           {
-            "name": "Sandy",
-            "count": 107
+            "name": "Adi",
+            "count": 8
           }
         ],
         "Questioned": [
           {
-            "name": "Matt Walsh",
-            "count": 15
-          },
-          {
-            "name": "Harry Sunder",
+            "name": "Geoff",
             "count": 2
-          },
-          {
-            "name": "Sandy",
-            "count": 2
-          },
-          {
-            "name": "Justin Barry",
-            "count": 1
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 1
           }
         ],
         "Disliked": [
           {
-            "name": "Matt McGovern",
-            "count": 6
+            "name": "Will",
+            "count": 3
           },
           {
-            "name": "Matt Walsh",
-            "count": 5
-          },
-          {
-            "name": "Ian Jaffe",
-            "count": 5
-          },
-          {
-            "name": "Jack Morris",
-            "count": 5
-          },
-          {
-            "name": "Harry Sunder",
+            "name": "Jesse",
             "count": 2
+          },
+          {
+            "name": "Shubs",
+            "count": 2
+          },
+          {
+            "name": "Morgan",
+            "count": 2
+          },
+          {
+            "name": "Connor",
+            "count": 1
           }
         ]
       },
       "topSeason": {
         "name": "Fall",
-        "count": 2292
+        "count": 272
       }
     },
-    "all": {
-      "messagesSent": 0,
-      "charactersSent": 0,
-      "reactionsGiven": 1,
-      "reactionsReceived": 0,
-      "favoriteReaction": "Loved",
-      "topReactedMessages": [],
-      "topByReaction": {
-        "Loved": [],
-        "Liked": [],
-        "Laughed": [],
-        "Questioned": [],
-        "Disliked": []
-      },
-      "topSeason": {
-        "name": "Summer",
-        "count": 0
-      }
-    },
-    "Shai": {
-      "messagesSent": 3,
-      "charactersSent": 159,
-      "reactionsGiven": 8,
-      "reactionsReceived": 2,
+    "Jesse": {
+      "messagesSent": 2673,
+      "charactersSent": 137106,
+      "reactionsGiven": 1035,
+      "reactionsReceived": 1120,
       "favoriteReaction": "Laughed",
       "topReactedMessages": [
         {
-          "text": "My meatballs are so swollen and my noodle is so wet and floppy",
-          "totalCount": 1,
+          "text": "Happy birth Connor, the man the myth, the legend [without a Facebook birthday]",
+          "totalCount": 7,
           "reactionsByType": {
+            "Loved": 5,
+            "Laughed": 1,
+            "Emphasized": 1
+          }
+        },
+        {
+          "text": "￼Today on insanity in massive slack channels",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "Anyway I’m happy to just commit to it I think, yolo easier to block calandras now and put a watch on flights — WFH in anchorage is still on the table for anyone who needs",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Liked": 3,
+            "Loved": 3
+          }
+        },
+        {
+          "text": "￼Same exact stare",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 4,
+            "Loved": 2
+          }
+        },
+        {
+          "text": "￼Stud",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Emphasized": 1,
+            "Loved": 5
+          }
+        }
+      ],
+      "topByReaction": {
+        "Loved": [
+          {
+            "name": "Will",
+            "count": 62
+          },
+          {
+            "name": "Morgan",
+            "count": 52
+          },
+          {
+            "name": "Adi",
+            "count": 41
+          },
+          {
+            "name": "Shubs",
+            "count": 27
+          },
+          {
+            "name": "Geoff",
+            "count": 22
+          }
+        ],
+        "Liked": [
+          {
+            "name": "Adi",
+            "count": 97
+          },
+          {
+            "name": "Shubs",
+            "count": 45
+          },
+          {
+            "name": "Will",
+            "count": 31
+          },
+          {
+            "name": "Geoff",
+            "count": 18
+          },
+          {
+            "name": "Morgan",
+            "count": 17
+          }
+        ],
+        "Laughed": [
+          {
+            "name": "Shubs",
+            "count": 122
+          },
+          {
+            "name": "Will",
+            "count": 121
+          },
+          {
+            "name": "Morgan",
+            "count": 76
+          },
+          {
+            "name": "Adi",
+            "count": 43
+          },
+          {
+            "name": "Connor",
+            "count": 21
+          }
+        ],
+        "Questioned": [
+          {
+            "name": "Adi",
+            "count": 6
+          },
+          {
+            "name": "Steve",
+            "count": 5
+          },
+          {
+            "name": "Morgan",
+            "count": 3
+          },
+          {
+            "name": "Shubs",
+            "count": 1
+          },
+          {
+            "name": "Geoff",
+            "count": 1
+          }
+        ],
+        "Disliked": [
+          {
+            "name": "Will",
+            "count": 4
+          },
+          {
+            "name": "Morgan",
+            "count": 2
+          },
+          {
+            "name": "Steve",
+            "count": 2
+          },
+          {
+            "name": "Shubs",
+            "count": 1
+          },
+          {
+            "name": "Adi",
+            "count": 1
+          }
+        ]
+      },
+      "topSeason": {
+        "name": "Fall",
+        "count": 734
+      }
+    },
+    "Morgan": {
+      "messagesSent": 903,
+      "charactersSent": 47387,
+      "reactionsGiven": 757,
+      "reactionsReceived": 807,
+      "favoriteReaction": "Laughed",
+      "topReactedMessages": [
+        {
+          "text": "￼The big day",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Loved": 8
+          }
+        },
+        {
+          "text": "Huge birthday wishes to our king ❤️🎉🍾 Steve !!!",
+          "totalCount": 8,
+          "reactionsByType": {
+            "Loved": 8
+          }
+        },
+        {
+          "text": "Best birthday wishes to the all timer Adi !!! Hope you’re waking up a crisp morning in the bay",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Loved": 7
+          }
+        },
+        {
+          "text": "CMV: Sam Altman looks like the child of Jesse and Geoff",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "Got a job offer to join the City’s law office!",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 6
+          }
+        }
+      ],
+      "topByReaction": {
+        "Loved": [
+          {
+            "name": "Will",
+            "count": 52
+          },
+          {
+            "name": "Shubs",
+            "count": 31
+          },
+          {
+            "name": "Jesse",
+            "count": 20
+          },
+          {
+            "name": "Steve",
+            "count": 20
+          },
+          {
+            "name": "Geoff",
+            "count": 19
+          }
+        ],
+        "Liked": [
+          {
+            "name": "Jesse",
+            "count": 22
+          },
+          {
+            "name": "Shubs",
+            "count": 21
+          },
+          {
+            "name": "Adi",
+            "count": 18
+          },
+          {
+            "name": "Will",
+            "count": 9
+          },
+          {
+            "name": "Geoff",
+            "count": 7
+          }
+        ],
+        "Laughed": [
+          {
+            "name": "Shubs",
+            "count": 106
+          },
+          {
+            "name": "Jesse",
+            "count": 84
+          },
+          {
+            "name": "Will",
+            "count": 84
+          },
+          {
+            "name": "Steve",
+            "count": 30
+          },
+          {
+            "name": "Adi",
+            "count": 21
+          }
+        ],
+        "Questioned": [
+          {
+            "name": "Jesse",
+            "count": 1
+          },
+          {
+            "name": "Adi",
+            "count": 1
+          }
+        ],
+        "Disliked": [
+          {
+            "name": "Will",
+            "count": 4
+          },
+          {
+            "name": "Jesse",
+            "count": 1
+          },
+          {
+            "name": "Adi",
+            "count": 1
+          }
+        ]
+      },
+      "topSeason": {
+        "name": "Spring",
+        "count": 268
+      }
+    },
+    "Connor": {
+      "messagesSent": 540,
+      "charactersSent": 32215,
+      "reactionsGiven": 176,
+      "reactionsReceived": 465,
+      "favoriteReaction": "Laughed",
+      "topReactedMessages": [
+        {
+          "text": "Just got chipotle, asked for side guac, the lady just put the guac like to one side of the bowl lmao",
+          "totalCount": 7,
+          "reactionsByType": {
+            "Laughed": 6,
             "Loved": 1
           }
         },
         {
-          "text": "My little macaroni weiner is yearning to get sloppy in some saucy cheese",
-          "totalCount": 1,
+          "text": "So you’re saying they’re classier and richer, but are they hotter?",
+          "totalCount": 6,
           "reactionsByType": {
-            "Emphasized": 1
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "￼￼Don’t ask me how I deduced it",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "On a different note, the senate unanimously voting to release Epstein files is big “red characters also voting to approve final quest in Avalon” energy",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Laughed": 6
+          }
+        },
+        {
+          "text": "https://news.virginia.edu/content/college-students-are-reading-less-uva-booktok-influencer-wants-change",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Loved": 5
           }
         }
       ],
       "topByReaction": {
         "Loved": [
           {
-            "name": "Justin Barry",
-            "count": 1
+            "name": "Will",
+            "count": 37
+          },
+          {
+            "name": "Shubs",
+            "count": 16
+          },
+          {
+            "name": "Morgan",
+            "count": 13
+          },
+          {
+            "name": "Steve",
+            "count": 9
+          },
+          {
+            "name": "Adi",
+            "count": 9
           }
         ],
-        "Liked": [],
-        "Laughed": [],
+        "Liked": [
+          {
+            "name": "Adi",
+            "count": 14
+          },
+          {
+            "name": "Jesse",
+            "count": 12
+          },
+          {
+            "name": "Will",
+            "count": 11
+          },
+          {
+            "name": "Shubs",
+            "count": 10
+          },
+          {
+            "name": "Morgan",
+            "count": 4
+          }
+        ],
+        "Laughed": [
+          {
+            "name": "Will",
+            "count": 70
+          },
+          {
+            "name": "Shubs",
+            "count": 48
+          },
+          {
+            "name": "Jesse",
+            "count": 30
+          },
+          {
+            "name": "Morgan",
+            "count": 15
+          },
+          {
+            "name": "Adi",
+            "count": 14
+          }
+        ],
         "Questioned": [],
-        "Disliked": []
+        "Disliked": [
+          {
+            "name": "Shubs",
+            "count": 2
+          },
+          {
+            "name": "Will",
+            "count": 2
+          },
+          {
+            "name": "Jesse",
+            "count": 2
+          },
+          {
+            "name": "Geoff",
+            "count": 1
+          }
+        ]
       },
       "topSeason": {
-        "name": "Fall",
-        "count": 3
+        "name": "Spring",
+        "count": 182
       }
     },
-    "Naomi": {
-      "messagesSent": 3,
-      "charactersSent": 154,
-      "reactionsGiven": 4,
-      "reactionsReceived": 3,
+    "Andrew": {
+      "messagesSent": 198,
+      "charactersSent": 13506,
+      "reactionsGiven": 54,
+      "reactionsReceived": 173,
       "favoriteReaction": "Laughed",
       "topReactedMessages": [
         {
-          "text": "I’ve retired the list days",
-          "totalCount": 3,
+          "text": "￼Right on the money — young female and racially diverse",
+          "totalCount": 7,
           "reactionsByType": {
-            "Laughed": 3
+            "Laughed": 7
+          }
+        },
+        {
+          "text": "￼￼￼Office for the day — parents just got their boat",
+          "totalCount": 6,
+          "reactionsByType": {
+            "Loved": 3,
+            "Emphasized": 3
+          }
+        },
+        {
+          "text": "I mentioned this already to CS chat, but as result of gov cuts MITRE is also having layoffs, just found out today that emails will be sent out Mon-Thur next week",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Emphasized": 5
+          }
+        },
+        {
+          "text": "￼￼Let’s go hoos",
+          "totalCount": 5,
+          "reactionsByType": {
+            "Loved": 5
+          }
+        },
+        {
+          "text": "Pretty normal, I’ve also been keeping a list",
+          "totalCount": 4,
+          "reactionsByType": {
+            "Laughed": 3,
+            "Loved": 1
           }
         }
       ],
       "topByReaction": {
-        "Loved": [],
-        "Liked": [],
-        "Laughed": [
+        "Loved": [
           {
-            "name": "Matt Walsh",
-            "count": 1
+            "name": "Shubs",
+            "count": 13
           },
           {
-            "name": "Justin Barry",
-            "count": 1
+            "name": "Will",
+            "count": 9
           },
           {
-            "name": "Harry Sunder",
+            "name": "Steve",
+            "count": 8
+          },
+          {
+            "name": "Adi",
+            "count": 5
+          },
+          {
+            "name": "Geoff",
+            "count": 5
+          }
+        ],
+        "Liked": [
+          {
+            "name": "Shubs",
+            "count": 10
+          },
+          {
+            "name": "Adi",
+            "count": 6
+          },
+          {
+            "name": "Jesse",
+            "count": 4
+          },
+          {
+            "name": "Will",
+            "count": 2
+          },
+          {
+            "name": "Geoff",
             "count": 1
           }
         ],
+        "Laughed": [
+          {
+            "name": "Shubs",
+            "count": 18
+          },
+          {
+            "name": "Morgan",
+            "count": 4
+          },
+          {
+            "name": "Adi",
+            "count": 3
+          },
+          {
+            "name": "Steve",
+            "count": 3
+          },
+          {
+            "name": "Jesse",
+            "count": 3
+          }
+        ],
         "Questioned": [],
-        "Disliked": []
+        "Disliked": [
+          {
+            "name": "Shubs",
+            "count": 2
+          },
+          {
+            "name": "Steve",
+            "count": 1
+          },
+          {
+            "name": "Will",
+            "count": 1
+          },
+          {
+            "name": "Geoff",
+            "count": 1
+          }
+        ]
       },
       "topSeason": {
-        "name": "Fall",
-        "count": 3
+        "name": "Spring",
+        "count": 147
       }
     }
   }
